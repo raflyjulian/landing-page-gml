@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Ibarra+Real+Nova:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.hero-banner .slick-arrow {
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: block !important;
+  pointer-events: auto !important;
+}
+
+.slick-slide > div {
+  margin: 0 10px;
+}
+.slick-list {
+  margin-left: -10px;
+  margin-right: -10px;
+}
+
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+}
